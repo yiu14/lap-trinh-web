@@ -1,0 +1,6 @@
+controller/LoginServlet.class
+controller/RegisterServlet.class
+model/Course.class
+util/DBConnection.class
+controller/CourseServlet.class
+dao/CourseDAO.class
